@@ -23,6 +23,11 @@ local Games = {
         Folder = "Universal",
         Script = "https://flowauth.net/v1/loaders/5986e494fa0ec3a28e374ca7d9239dd4.lua",
     },
+    ["Violence District"] = {
+        Folder = "ViolenceDistrict",
+        GameId = "6739698191",
+        Script = "https://flowauth.net/v1/loaders/b78edcf968e262383424328b5c51d2f1.lua",
+    },
 }
 
 if getgenv and getgenv().ChloeX_Running then

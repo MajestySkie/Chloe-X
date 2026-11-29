@@ -25,7 +25,7 @@ local Games = {
     },
     ["Violence District"] = {
         Folder = "ViolenceDistrict",
-        GameId = "6739698191",
+        GameId = 6739698191,
         Script = "https://flowauth.net/v1/loaders/b78edcf968e262383424328b5c51d2f1.lua",
     },
 }

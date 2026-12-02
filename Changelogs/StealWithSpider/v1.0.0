@@ -1,0 +1,28 @@
+{
+  "Title": "Steal with Spider Arms",
+  "Version": "v1.0.0",
+  "Date": "02 Dec 2026",
+  "Logs": [
+    "[+] Biome Selection",
+    "[+] Rarity Selection (Strict Mode)",
+    "[+] Egg Name Selection (Strict Mode)",
+    "[+] Stealing Methods (Fast & Slow)",
+    "[+] Post-Stealing Drop Options (Deposit to Base & Front Safe Zone)",
+    "[+] Collected Egg Delay",
+    "[+] Auto Steal Eggs",
+    "[+] Auto Training Schedule (Night & Always)",
+    "[+] Deposited Egg Methods (Input to Smasher & Save to Backpack)",
+    "[+] Smasher Methods (When Machine Is Full & After Stealing)",
+    "[+] Advanced Smasher Filters (Egg Rarity & Name)",
+    "[+] Training Upgrader",
+    "[+] Base Upgrader",
+    "[+] Smasher Upgrader",
+    "[+] Stomp Arms Upgrader",
+    "[+] Pet Selling Filters (Minimum Earnings & Minimum Best Pets)",
+    "[+] Egg Selling Filters (Rarity & Name)",
+    "[+] Auto-Equip Best Pets (Adjustable Interval in Minutes & Seconds)",
+    "[+] Egg Placement by Rarity",
+    "[+] Auto Hatch Eggs",
+    "[+] Rarity Webhook Notifications"
+  ]
+}

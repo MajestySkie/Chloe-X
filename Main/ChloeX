@@ -28,6 +28,11 @@ local Games = {
         GameId = 6739698191,
         Script = "https://flowauth.net/v1/loaders/b78edcf968e262383424328b5c51d2f1.lua",
     },
+    ["Steal with Spider Arms"] = {
+        Folder = "StealWithSpiderArms",
+        GameId = 10776408857,
+        Script = "https://flowauth.net/v1/loaders/bf65d05f69a86c18b87eee985bfa5c33.lua",
+    },
 }
 
 if getgenv and getgenv().ChloeX_Running then

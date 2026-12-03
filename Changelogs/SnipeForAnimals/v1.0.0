@@ -1,0 +1,30 @@
+{
+  "Title": "Snipe For Animals",
+  "Version": "v1.0.0",
+  "Date": "03 Dec 2026",
+  "Logs": [
+    "[+] Sniping Progress Tracker",
+    "[+] Sniping Modes (No Animation & Animation)",
+    "[+] Target Zone Selection (Multi-Select & Dynamic Best Zone)",
+    "[+] Target Priority (Highest in Best Zone, Highest Tier, Farthest & Nearest)",
+    "[+] Target Tier Selection (Multi-Select)",
+    "[+] Adjustable Snipe Delay",
+    "[+] Shooting Range Automation",
+    "[+] x2 Hit Automation",
+    "[+] Shooting Range Upgrader",
+    "[+] Base Size Upgrader",
+    "[+] Gun Upgrader",
+    "[+] Animal Selling Filters (Minimum Earnings & Lowest Earnings Among Best Animals)",
+    "[+] Selling Interval (Seconds & Minutes)",
+    "[+] Sell All Animals",
+    "[+] Advanced Selling Filters (Rarity, Size & Mutation)",
+    "[+] Index Claim Automation",
+    "[+] Auto-Equip Best Animals (Adjustable Interval in Seconds & Minutes)",
+    "[+] Last Collected Animals Tracker (15 Slots)",
+    "[+] Rarity Webhook Notifications",
+    "[+] Collected Pets Webhook Notifications (Test Webhook)",
+    "[+] Kaitun Automation (Zero to Endgame: Stages, Shooting Range, Base Size, Guns & Index)",
+    "[+] Action User Tracker (Action, Target Animals, Zones, Target Tier & Highest Target in Zone)",
+    "[+] User Progress Tracker (Progress %, Stage, Shooting Range, Base Size, Gun, Money, ScopePoints & Lowest Best)"
+  ]
+}

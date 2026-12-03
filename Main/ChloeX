@@ -33,6 +33,11 @@ local Games = {
         GameId = 10776408857,
         Script = "https://flowauth.net/v1/loaders/bf65d05f69a86c18b87eee985bfa5c33.lua",
     },
+    ["Snipe For Animals"] = {
+        Folder = "SnipeForAnimals",
+        GameId = 10776692342,
+        Script = "https://flowauth.net/v1/loaders/6df031c093a17d3a4bc00d0151ae2365.lua",
+    },
 }
 
 if getgenv and getgenv().ChloeX_Running then

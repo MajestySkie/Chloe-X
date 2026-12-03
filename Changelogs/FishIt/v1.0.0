@@ -1,4 +1,3 @@
-```json
 {
     "Title": "Fish It",
     "Version": "v1.0.0",
@@ -34,4 +33,3 @@
         "[+] System Architecture (ThreadGuard Sessions, Guard Pause Integration, Async Dropdowns & Hashed Net Remote Resolver)"
     ]
 }
-```

@@ -19,9 +19,10 @@ local Games = {
         GameId = 6701277882,
         Script = "https://flowauth.net/v1/loaders/7a1cda839c006a7d11a74047c1d45123.lua",
     },
-    ["Universal"] = {
-        Folder = "Universal",
-        Script = "https://flowauth.net/v1/loaders/5986e494fa0ec3a28e374ca7d9239dd4.lua",
+    ["Fisch"] = {
+        Folder = "Fisch",
+        GameId = 5750914919,
+        Script = "https://flowauth.net/v1/loaders/29e12231eae7bf100e0d2ffe7e1530c9.lua",
     },
     ["Violence District"] = {
         Folder = "ViolenceDistrict",
@@ -37,6 +38,10 @@ local Games = {
         Folder = "SnipeForAnimals",
         GameId = 10776692342,
         Script = "https://flowauth.net/v1/loaders/6df031c093a17d3a4bc00d0151ae2365.lua",
+    },
+    ["Universal"] = {
+        Folder = "Universal",
+        Script = "https://flowauth.net/v1/loaders/5986e494fa0ec3a28e374ca7d9239dd4.lua",
     },
 }
 

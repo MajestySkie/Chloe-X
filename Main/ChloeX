@@ -39,6 +39,11 @@ local Games = {
         GameId = 10776692342,
         Script = "https://flowauth.net/v1/loaders/6df031c093a17d3a4bc00d0151ae2365.lua",
     },
+    ["Anime Pixel Legends"] = {
+        Folder = "AnimePixelLegends",
+        GameId = 10774764208,
+        Script = "https://flowauth.net/v1/loaders/d7b937db33d5de8c86cb461b3be52c6f.lua",
+    },
     ["Universal"] = {
         Folder = "Universal",
         Script = "https://flowauth.net/v1/loaders/5986e494fa0ec3a28e374ca7d9239dd4.lua",

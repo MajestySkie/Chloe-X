@@ -1,0 +1,32 @@
+{
+  "Title": "Anime Pixel Legends",
+  "Version": "v1.0.0",
+  "Date": "09 Dec 2026",
+  "Logs": [
+    "[+] Added Full Gamepass Bypass, 3x Battle Speed, Ultimate & Gear Controls, Summon Skip/Hide & Anti-AFK",
+    "[+] Added Story Controller (Story Mode, Dynamic Chapter, Stage & Difficulty Selection, Retry On Defeat)",
+    "[+] Added Infinite Controller (Live Wave Tracker, Reset At Wave Slider & Keep Session Awake)",
+    "[+] Added Raid Controller (Raid Boss & Difficulty Selection with Automated Runs)",
+    "[+] Added Boss Rush Controller (Rush Selection, Live Cooldown Tracker & Continue On Win)",
+    "[+] Added Elemental Rush Controller (Elemental Boss Selection with Automated Runs)",
+    "[+] Added World Boss Controller (Next Spawn Timer, Watch & Join, Claim Loot Bags & Fight Now)",
+    "[+] Added Guild Boss Controller (Attempts & Loot Tracker, Automated Runs & Claim Loot)",
+    "[+] Added Secret Boss Controller (Encounter Modes: Ask Popup, Fight Immediately & Ignore)",
+    "[+] Added Summon Controller & Tracker (Dynamic Banners, 1x/10x/50x Rolls, Stop On Rarity, Free Daily Claim, Pity & Rarity Counter)",
+    "[+] Added Eggs Controller (Start Hatch Eggs, Hatch Now, Live Storage Counter & Equip Best Pet)",
+    "[+] Added Crest Controller (Target Fighter & Rarity, Target Crest Selection with All-Name Crest Filter & 10x Bulk Roll)",
+    "[+] Added Team Heroes Controller (Team Slot Switcher, Class/Rarity/Type/Name Filters, Sorting & Equip Best Heroes)",
+    "[+] Added Awakening Heroes Controller (Active/All Fighter Filter, Minimum Rarity, Feed Scrolls & Craft Missing Medals)",
+    "[+] Added Grade Character Controller (Active/All Fighter Filter, Minimum Rarity & Duplicate Grade Upgrades up to Max Grade)",
+    "[+] Added Gear Controller (Target Fighter & Gear Filters, Automated Best Gear Equipping & Worn Gear Reforge Tier)",
+    "[+] Added Upgrade Gear Controller (Target Scope, Gear & Rarity Filters, Target Level & Automated Upgrades)",
+    "[+] Added Limit Break Controller (Target Scope, Gear & Rarity Filters & Automated Limit Break)",
+    "[+] Added Skill Tree Controller (Active/All Fighter Filter, Branch Path Priority & Automated Point Spending)",
+    "[+] Added Hero Bond Controller (Active/All Fighter Filter, Priority Rotation & Live Bond Level Tracker)",
+    "[+] Added Salvage Gear Controller (Salvage Rarities, Gear Selection, Maximum Quality Tier Filter & Automated Salvaging)",
+    "[+] Added Selling Gear Controller (Sell Drop Rarities, Keep Drop Tiers Sync & Instant Bag-Matching Sales)",
+    "[+] Added Pets Selling Controller (Sell Pet Rarity Filter, Storage Tracker & Automated Pet Selling)",
+    "[+] Added Loot Bags Controller (World Boss & Guild Loot Bag Tracker, Open Loot Bags)",
+    "[+] Added Cook Controller (Meal Selection, Live Active Buff Timer, Cook When Available, Eat When Expired & Replace Active Buff)"
+  ]
+}

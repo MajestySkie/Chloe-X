@@ -1,0 +1,17 @@
+{
+  "Title": "Fish It",
+  "Version": "v1.1.0",
+  "Date": "13 Dec 2026",
+  "Logs": [
+    "[+] Added Christmas Event Controller (Present Rain, Glacial Serpent Hunt, Christmas Island Teleport & Glacial Serpent Support)",
+    "[+] Added Door Christmas Controller (Holiday Doors Tracker, Automatic Door Knocking & Rhythm Minigame Solver)",
+    "[+] Added Ice Skating Controller (Daily Skating Progress Tracker & Automatic Present Collection)",
+    "[+] Added Sled Race Controller (Automatic Sled Racing, Track-Space Obstacle Dodging, Present Collection & Streak Tracking)",
+    "[+] Added Christmas Island to Teleport List & EventFish Index Progress Support",
+    "[+] Added Gingerbread Clock Support to Event Controller (Priority Event, Event Selection, Shoreline Positioning & Look Direction)",
+    "[*] Optimized Christmas Event Toggles & Auto Event Shutdown with Asynchronous Execution, Cached StatTracker Updates & Reduced Redundant Streaming Calls",
+    "[=] Fixed Start Knock Door Self-Deadlock During CHG Pause Checks & Added Full HolidayLootbox Spin Completion Wait Before Switching Doors",
+    "[=] Fixed Sled Race Obstacle Collisions, Ocean Fling After Toggle-Off & 10/10 Present Claim Stability",
+    "[=] Fixed Event Controller Priority Event Trigger, Raycast Zone Filtering & CHG Resume Guard Cleanup on Exit"
+  ]
+}

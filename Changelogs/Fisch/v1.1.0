@@ -1,0 +1,14 @@
+{
+  "Title": "Fisch",
+  "Version": "v1.1.0",
+  "Date": "18 Dec 2026",
+  "Logs": [
+    "[+] Added Advanced Fishing Controller Section & Moved True Progress Speed, Add Reel Speed, Perfect Catch Chance, Reel Fail Chance, Only Fail in Rarity, & Perfect Catch at Rarity into It",
+    "[+] Added Reel Boost Speed Chance Slider (Default: 90%) to Control How Often Bonus Reel Speed Triggers Per Catch While Keeping Special & Admin Event Fish Unboosted in Instant Safe Mode",
+    "[/] Improved Anti-AFK, Lantern Interaction, & Input Safety Against Client Detection (PC & Mobile Support) [NEW]",
+    "[/] Improved Instant Safe Reeling Safety for Special & Admin Abuse Events (Admin Abuse Protection)",
+    "[/] Updated Default Reel Tuning: Perfect Catch Chance to 50%, Reel Fail Chance to 5%, Only Fail in Rarity to Trash Through Rare, & Perfect Catch at Rarity Automatically Selected from Mythical and Above",
+    "[/] Fixed Startup Freeze & Lag Spikes on Mobile Executors",
+    "[/] Improved Stealth & Anti-Detection Protection Across Scripts by Stripping Identifying Object Footprints & Isolating Core Services to Prevent Client Detection"
+  ]
+}

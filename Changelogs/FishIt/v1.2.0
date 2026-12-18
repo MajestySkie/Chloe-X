@@ -1,0 +1,11 @@
+{
+  "Title": "Fish It",
+  "Version": "v1.2.0",
+  "Date": "18 Dec 2026",
+  "Logs": [
+    "[+] Redesigned Withering Quest Controller with Dynamic Withering Panel Displaying NPC, Status, & All Objectives Until Completion for the Active Quest",
+    "[+] Added Select Withering Quest Dropdown Supporting All Quests, Part 1 (Rod), Part 2 (Bait), Part 3 (Tribunal Rod), Part 4 (Divine Power), & Part 5 (A Step Beyond), Paired with Start Withering Progress Toggle",
+    "[/] Fixed Withering Auto Index to Share Index Controller Water Coordinates & Lock onto the Active Area Until 100% Completion Without Teleporting Early or Skipping Locked Chapter 1 Areas",
+    "[/] Fixed Index Controller Area Progress & Rarity Detection so Secret, Forgotten, Mythic, & Legendary Fish Counts Match the In-Game Fish Index UI & Legendary Exchange Probability Checks"
+  ]
+}

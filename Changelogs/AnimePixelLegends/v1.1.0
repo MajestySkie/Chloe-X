@@ -1,0 +1,10 @@
+{
+  "Title": "Anime Pixel Legends",
+  "Version": "v1.1.0",
+  "Date": "21 Dec 2026",
+  "Logs": [
+    "[/] Fixed multi-account Raid Party Join leaving early at the result screen while the host remains inside waiting for Auto Raid restart",
+    "[/] Extended Solo and Party Auto Raid result grace timers so runs continue seamlessly inside the raid room without exiting",
+    "[/] Fixed Auto Summon stopping unexpectedly on temporary server delays by syncing roll cooldown timing and retrying transient refusals"
+  ]
+}

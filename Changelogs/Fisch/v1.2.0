@@ -1,0 +1,11 @@
+{
+  "Title": "Fisch",
+  "Version": "v1.2.0",
+  "Date": "25 Dec 2026",
+  "Logs": [
+    "[/] Updated Toxinburst Rod & Artisan Rod to show their level and location requirements in Buy Rods",
+    "[/] Reworked Sunstone TimeFlow: The Cut Gem is now collected by pulling the track lever and waiting for the minecart",
+    "[/] Reworked Sunstone TimeFlow: The Rough Geode now plays the real Spear minigame before collecting (a Spear is required)",
+    "[/] Fixed Reel (Instant & Instant Safe) interfering with the Spear geode minigame"
+  ]
+}

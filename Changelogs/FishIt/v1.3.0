@@ -1,0 +1,14 @@
+{
+  "Title": "Fish It",
+  "Version": "v1.3.0",
+  "Date": "24 Dec 2026",
+  "Logs": [
+    "[+] Added Advanced Pity Controller under Secret Pity Controller (Change Rod in Catch 0-1000 slider, Select Rod u want to change, and Automation Change Rod with automatic restore on reset)",
+    "[+] Added Secret Catch Animation override (Ultimate Catch) to Animation Controller",
+    "[/] Replaced Throwing Orb in Catch input with a 0-1000 slider and prioritized changing rod before throwing orb",
+    "[/] Updated Auto Equip Best Rod priority list with Voidspire Rod tiers and corrected Withering Rod ordering",
+    "[/] Fixed custom rod Idle Animation being interrupted during Instant Fishing",
+    "[/] Fixed Anomaly Tear retry loop and duplicate proximity interaction triggers",
+    "[/] Fixed Highwind Mines ore notifications being hidden when Disable Fishing Effect is active"
+  ]
+}

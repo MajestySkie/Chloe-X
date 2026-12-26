@@ -54,7 +54,6 @@ if getgenv and getgenv().ChloeX_Running then
     return Games
 end
 
--- // GameId is still 0 before the game has loaded, that would pick Universal in every game
 if not game:IsLoaded() then
     game.Loaded:Wait()
 end
@@ -83,7 +82,6 @@ if targetGame and targetGame.Script and targetGame.Script ~= "" then
         local success, body = pcall(function()
             return game:HttpGet(targetGame.Script)
         end)
-        -- // the server answers with JSON or HTML when it refuses, a loader never starts like that
         if success and type(body) == "string" and body ~= "" and not body:find("^%s*[<{]") and not body:find("^404") then
             chunk, reason = loadstring(body)
         else

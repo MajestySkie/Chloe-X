@@ -54,6 +54,11 @@ if getgenv and getgenv().ChloeX_Running then
     return Games
 end
 
+-- // GameId is still 0 before the game has loaded, that would pick Universal in every game
+if not game:IsLoaded() then
+    game.Loaded:Wait()
+end
+
 local currentGameId = game.GameId
 local currentPlaceId = game.PlaceId
 local targetGame = nil
@@ -73,26 +78,26 @@ if not targetGame then
 end
 
 if targetGame and targetGame.Script and targetGame.Script ~= "" then
-    local success, scriptContent = pcall(function()
-        return game:HttpGet(targetGame.Script)
-    end)
-
-    local isValidBody = success
-        and type(scriptContent) == "string"
-        and scriptContent ~= ""
-        and not string.find(scriptContent, "^40" .. "4")
-        and not string.find(scriptContent, "40" .. "4: Not Found")
-        and not string.find(scriptContent, "^%s*<")
-
-    if isValidBody then
-        local chunk, compileErr = loadstring(scriptContent)
-        if chunk then
-            chunk()
+    local chunk, reason = nil, nil
+    for attempt = 1, 3 do
+        local success, body = pcall(function()
+            return game:HttpGet(targetGame.Script)
+        end)
+        -- // the server answers with JSON or HTML when it refuses, a loader never starts like that
+        if success and type(body) == "string" and body ~= "" and not body:find("^%s*[<{]") and not body:find("^404") then
+            chunk, reason = loadstring(body)
         else
-            warn("Failed to compile loader:", compileErr)
+            reason = tostring(body):sub(1, 150)
         end
+        if chunk then
+            break
+        end
+        task.wait(attempt * 2)
+    end
+    if chunk then
+        chunk()
     else
-        warn("Failed to fetch loader!")
+        warn("Failed to load " .. targetGame.Folder .. ":", reason)
     end
 end
 

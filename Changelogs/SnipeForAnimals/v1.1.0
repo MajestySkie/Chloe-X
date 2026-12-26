@@ -1,0 +1,14 @@
+{
+  "Title": "Snipe For Animals",
+  "Version": "v1.1.0",
+  "Date": "27 Dec 2026",
+  "Logs": [
+    "[+] Double-Shot in No-Scope works again",
+    "[+] Added Lucky Snipe Controller in Main with multi-select Lucky Snipe Rarity filter and Start Lucky Snipe toggle across Animation, No Animation, and Kaitun modes",
+    "[+] Added Priority Hit Present toggle in Sniping Controller to prioritize dropped Santa Presents before animals, including No Animation surface aiming and Training/Kaitun wakeup",
+    "[+] Added Start Claim Pass toggle in Christmas Event Controller to collect completed Christmas Pass quests and unlocked Free or Premium tiers",
+    "[+] Added Claim Free Chest button in Upgrade Controller",
+    "[/] Updated Rift Controller for the latest Gold Mine update to pull the Candy Press directly for Mine payouts without removed Slide or Sell steps, updated the action button to Pull Press Now, and displayed Press payouts on the status panel",
+    "[/] Fixed a race condition between active shots or cutscenes and gun upgrades so gun purchases wait for shots to complete and sniping pauses cleanly before moving to the Gun Shop"
+  ]
+}

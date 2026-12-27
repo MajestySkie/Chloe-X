@@ -1,0 +1,21 @@
+{
+  "Title": "Fisch",
+  "Version": "v1.3.0",
+  "Date": "28 Dec 2026",
+  "Logs": [
+    "[+] Added Starfall Controller in the Menu tab: it lists the items in fallen stars with their location, collects the ones you pick and brings you back",
+    "[+] Added NPC Quest \"Miso (Find Nate)\": perfect catches with Nates Blade, Nate's lost items, the hidden wall, Dr. It Fish and Nate (new, still being tested)",
+    "[+] Rod Quest now does the start of Nates Blade: the computer PIN, the Broken Blade and the Luminescent Cavern unlock. For the Crimson Cavern it fishes at the shore until a Colossal Blue Dragon Hunt appears, your totems are never used (the dragon and later steps are still being tested)",
+    "[+] Rod Quest now fetches the Bag of Chips for the Cheeto Rod",
+    "[+] Added Minigame Spawn in Advanced Fishing Controller: Instant starts the minigame right away, Legit waits for the opening animation like the normal game",
+    "[+] Treasure: added the Repair & Collect at slider, maps are repaired once you hold that many",
+    "[/] Aquarium now runs from fewer controls, and only equips the best fish again when your best set changes",
+    "[/] Meteor quests now wait beside the crater, reuse totems as soon as it clears and use your Experimental Lens if you own one",
+    "[/] Merlin Shop unlock now runs the rift quest and shows the rift timer",
+    "[/] The Deep quests now go to the right quest giver for each step and refill your oxygen",
+    "[/] Quest Crab Cages now use a cage strong enough for the quest fish",
+    "[/] A totem the game refuses is no longer retried over and over, fishing goes on",
+    "[/] Characters now stand in front of NPCs, so NPCs that refused to talk from the side now answer",
+    "[/] Fixed fishing at Ancient Isle facing the cliff"
+  ]
+}

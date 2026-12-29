@@ -1,0 +1,13 @@
+{
+  "Title": "Violence District",
+  "Version": "v1.1.0",
+  "Date": "30 Dec 2026",
+  "Logs": [
+    "[+] Added Christmas Controller in Main (Start Gift Farming & Teleport to Tree with Gift)",
+    "[+] Added Esp Gift and Esp Tree in Visuals (Advanced Esp Controller)",
+    "[+] Added Pallet Dropper Controller in Main (Drop Pallet Target for Chase & Carry, Trigger Radius, and Start Drop Pallet)",
+    "[/] Improved Silent Aim TOF for full 360-degree coverage and cleaner shot origin alignment",
+    "[/] Improved Auto Unhook Self in Ability Controller with lower default depth and Unhook Depth slider",
+    "[/] Fixed Hidden Controller mobile animation/dash stability and added mobile Auto Parry fallback"
+  ]
+}
